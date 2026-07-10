@@ -1,17 +1,415 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Web Project</title>
-    
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taurus Bike Web | The Digital Atelier & Exhibition</title>
+  <meta name="description" content="Explore the digital archive of the Taurus Bike Shop. A museum-curated exhibition of vintage blueprints, legendary frame craftsmanship, and cycling heritage since 1908.">
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <h1>Hello, World!</h1>
-    <p>My HTML, CSS, and JavaScript are now connected.</p>
-
-    <script src="script.js"></script>
+  <!-- Screen Grid Overlay (Museum Aesthetic) -->
+  <div class="grid-overlay"></div>
+  <!-- Main Header & Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-accent">T</span>AURUS
+        <span class="logo-sub">ATELIER</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#origin">The Origin</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#atelier">The Atelier</a>
+        <a href="#gallery">The Gallery</a>
+      </nav>
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle visual theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6.364 6.364 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a href="#gallery" class="cta-button nav-cta">Enter Gallery</a>
+      </div>
+      
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg" style="background-image: url('assets/blueprint.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge animate-fade">Exhibition No. 01 / Heritage</span>
+      <h1 class="hero-title animate-text">TAURUS BIKE WEB</h1>
+      <p class="hero-subtitle animate-fade">A digital archive dedicated to the history, meticulous craftsmanship, and steel legacy of the Taurus Bike Atelier.</p>
+      <div class="hero-actions animate-fade">
+        <a href="#origin" class="btn btn-primary">Enter the Exhibition</a>
+        <a href="#gallery" class="btn btn-secondary">Explore Artifacts</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="scroll-text">Scroll to Browse</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+  <!-- The Origin Section -->
+  <section id="origin" class="origin-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / Foundation</span>
+        <h2 class="section-title">The Origin</h2>
+      </div>
+      
+      <div class="origin-grid">
+        <div class="origin-text-block">
+          <div class="origin-year">1908</div>
+          <h3 class="origin-subtitle">The Forge is Lit in Milan</h3>
+          <p class="origin-paragraph">
+            In the heart of Lombardy in 1908, the Taurus Atelier was born out of a dedication to frame geometry and raw steel. While the world rushed toward automated mass production, a small team of artisans chose the slower, meticulous path of custom tube-lug construction and hand-brazing.
+          </p>
+          <p class="origin-paragraph">
+            Every frame built during these formative years carried the signature Taurus badge—a symbol of structural integrity and balanced weight distribution. Our founders believed a bicycle is not merely a tool for transit, but an extension of the rider's posture and a testament to metallurgical mastery.
+          </p>
+          <div class="origin-quote">
+            <blockquote>"Steel has memory. It remembers the heat of the forge, the curve of the jig, and the hands that shaped it."</blockquote>
+            <cite>— Vittorio Taurus, Master Framer</cite>
+          </div>
+        </div>
+        
+        <div class="origin-spec-card">
+          <div class="spec-header">
+            <h4>TECHNICAL SCHEMATIC / 1908 Roadster</h4>
+            <span class="spec-id">ARCHIVE-001</span>
+          </div>
+          <ul class="spec-list">
+            <li>
+              <span class="spec-label">Tubing</span>
+              <span class="spec-value">Double-Butted Italian Steel</span>
+            </li>
+            <li>
+              <span class="spec-label">Joints</span>
+              <span class="spec-value">Hand-Carved Reinforced Lugs</span>
+            </li>
+            <li>
+              <span class="spec-label">Brazing</span>
+              <span class="spec-value">Low-Temp Brass Filler</span>
+            </li>
+            <li>
+              <span class="spec-label">Finish</span>
+              <span class="spec-value">Triple-Layer Black Enamel</span>
+            </li>
+            <li>
+              <span class="spec-label">Weight</span>
+              <span class="spec-value">11.8 kg (Fully Equipped)</span>
+            </li>
+          </ul>
+          <div class="spec-blueprint-preview">
+            <svg viewBox="0 0 200 100" fill="none" stroke="currentColor" stroke-width="0.75" opacity="0.3">
+              <circle cx="50" cy="65" r="30"></circle>
+              <circle cx="150" cy="65" r="30"></circle>
+              <circle cx="95" cy="65" r="6"></circle>
+              <line x1="50" y1="65" x2="95" y2="65"></line>
+              <line x1="95" y1="65" x2="140" y2="35"></line>
+              <line x1="50" y1="65" x2="80" y2="30"></line>
+              <line x1="80" y1="30" x2="140" y2="35"></line>
+              <line x1="80" y1="30" x2="95" y2="65"></line>
+              <line x1="150" y1="65" x2="140" y2="35"></line>
+              <line x1="80" y1="30" x2="72" y2="20"></line>
+              <line x1="140" y1="35" x2="145" y2="22"></line>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- The Timeline Section -->
+  <section id="timeline" class="timeline-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Historical Milestones</span>
+        <h2 class="section-title">The Timeline</h2>
+      </div>
+      <div class="timeline-layout">
+        <!-- Interactive Nodes List -->
+        <div class="timeline-nav">
+          <div class="timeline-progress-bar">
+            <div class="timeline-progress-fill"></div>
+          </div>
+          
+          <div class="timeline-node active" data-era="1908">
+            <div class="node-dot"></div>
+            <div class="node-year">1908</div>
+            <div class="node-title">The Foundation</div>
+          </div>
+          <div class="timeline-node" data-era="1935">
+            <div class="node-dot"></div>
+            <div class="node-year">1935</div>
+            <div class="node-title">The Racing Era</div>
+          </div>
+          <div class="timeline-node" data-era="1972">
+            <div class="node-dot"></div>
+            <div class="node-year">1972</div>
+            <div class="node-title">Chromoly Breakthrough</div>
+          </div>
+          <div class="timeline-node" data-era="2005">
+            <div class="node-dot"></div>
+            <div class="node-year">2005</div>
+            <div class="node-title">Modern Classic Fusion</div>
+          </div>
+          <div class="timeline-node" data-era="2026">
+            <div class="node-dot"></div>
+            <div class="node-year">Present</div>
+            <div class="node-title">The E-Heritage</div>
+          </div>
+        </div>
+        <!-- Detail Display Card -->
+        <div class="timeline-detail-card">
+          <div class="card-glass-glow"></div>
+          <div class="timeline-content-wrapper">
+            <span class="curator-note">Museum Display Case / Era Details</span>
+            <h3 id="timeline-detail-year" class="detail-year">1908</h3>
+            <h4 id="timeline-detail-title" class="detail-title">The Foundation & Forge</h4>
+            <p id="timeline-detail-text" class="detail-text">
+              The first Taurus workshop is opened, crafting custom steel bicycles for commuters and tourers. Frame joints are carefully shaped by hand to ensure stress is distributed evenly across tubes.
+            </p>
+            <div class="detail-meta">
+              <span class="meta-tag">Milestone #1</span>
+              <span id="timeline-detail-location" class="meta-tag">Location: Milan, Italy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- The Atelier Section -->
+  <section id="atelier" class="atelier-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Artistry & Craft</span>
+        <h2 class="section-title">The Atelier</h2>
+      </div>
+      <div class="atelier-grid">
+        <!-- Step 1 -->
+        <div class="atelier-card">
+          <div class="card-num">01</div>
+          <h3 class="card-title">Frame Engineering</h3>
+          <p class="card-desc">
+            We begin with manual draft drawings mapping rider reach, tube intersections, and custom fork rake. Every tube length is calculated to the tenth of a millimeter.
+          </p>
+          <div class="card-blueprint-deco">
+            <div class="line-x"></div>
+            <div class="circle-r"></div>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="atelier-card">
+          <div class="card-num">02</div>
+          <h3 class="card-title">Material Curation</h3>
+          <p class="card-desc">
+            Only the finest double-butted Columbus steel tubes are selected. They offer high tensile strength, natural vibration dampening, and a lifelong frame memory.
+          </p>
+          <div class="card-blueprint-deco">
+            <div class="line-y"></div>
+            <div class="grid-dots"></div>
+          </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="atelier-card">
+          <div class="card-num">03</div>
+          <h3 class="card-title">Low-Temp Brazing</h3>
+          <p class="card-desc">
+            Tubes are joined using classic lugs and low-temperature silver alloy brazing. This protects the steel from crystalline structure damage caused by high heat.
+          </p>
+          <div class="card-blueprint-deco">
+            <div class="angle-arc"></div>
+            <div class="line-diagonal"></div>
+          </div>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="atelier-card">
+          <div class="card-num">04</div>
+          <h3 class="card-title">Exquisite Finish</h3>
+          <p class="card-desc">
+            A painstaking multi-layer chroming and paint finishing cycle is applied. Frames are hand-polished, resulting in the iconic mirror luster and signature red coachlines.
+          </p>
+          <div class="card-blueprint-deco">
+            <div class="circle-concentric"></div>
+            <div class="border-cross"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- The Gallery Section -->
+  <section id="gallery" class="gallery-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Historic Artifacts</span>
+        <h2 class="section-title">The Gallery</h2>
+      </div>
+      <!-- Filters -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Exhibits</button>
+        <button class="filter-btn" data-filter="vintage">Vintage (1900-1950)</button>
+        <button class="filter-btn" data-filter="classic">Classics (1950-1990)</button>
+        <button class="filter-btn" data-filter="modern">Modern Heritage</button>
+      </div>
+      <!-- Grid -->
+      <div class="gallery-grid">
+        <!-- Exhibit 1 -->
+        <div class="gallery-item" data-category="vintage" data-id="101">
+          <div class="item-img-container">
+            <img src="assets/bike-1908.jpg" alt="1908 Taurus Classic Roadster" class="gallery-img">
+            <div class="item-overlay">
+              <span class="item-action">Inspect Archive</span>
+            </div>
+          </div>
+          <div class="item-info">
+            <span class="item-exhibit-no">EXHIBIT-101</span>
+            <h3 class="item-name">1908 Classic Roadster</h3>
+            <p class="item-era">Vintage Era</p>
+          </div>
+        </div>
+        <!-- Exhibit 2 -->
+        <div class="gallery-item" data-category="vintage" data-id="102">
+          <div class="item-img-container">
+            <img src="assets/bike-1935.jpg" alt="1935 Taurus Corsa Racing Bike" class="gallery-img">
+            <div class="item-overlay">
+              <span class="item-action">Inspect Archive</span>
+            </div>
+          </div>
+          <div class="item-info">
+            <span class="item-exhibit-no">EXHIBIT-102</span>
+            <h3 class="item-name">1935 Corsa Racing</h3>
+            <p class="item-era">Vintage Era</p>
+          </div>
+        </div>
+        <!-- Exhibit 3 -->
+        <div class="gallery-item" data-category="classic" data-id="103">
+          <div class="item-img-container">
+            <img src="assets/bike-1972.jpg" alt="1972 Taurus Condor Track Bike" class="gallery-img">
+            <div class="item-overlay">
+              <span class="item-action">Inspect Archive</span>
+            </div>
+          </div>
+          <div class="item-info">
+            <span class="item-exhibit-no">EXHIBIT-103</span>
+            <h3 class="item-name">1972 Condor Track</h3>
+            <p class="item-era">Classic Era</p>
+          </div>
+        </div>
+        <!-- Exhibit 4 -->
+        <div class="gallery-item" data-category="modern" data-id="104">
+          <div class="item-img-container">
+            <img src="assets/bike-modern.jpg" alt="Modern Taurus E-Legacy Hybrid Bike" class="gallery-img">
+            <div class="item-overlay">
+              <span class="item-action">Inspect Archive</span>
+            </div>
+          </div>
+          <div class="item-info">
+            <span class="item-exhibit-no">EXHIBIT-104</span>
+            <h3 class="item-name">Taurus E-Legacy</h3>
+            <p class="item-era">Modern Heritage</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Interactive Inspection Modal -->
+  <div id="museum-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="modal-close" aria-label="Close modal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="modal-content">
+      <div class="modal-gallery-view">
+        <img id="modal-img" src="" alt="Exhibition item details">
+      </div>
+      <div class="modal-details-view">
+        <span id="modal-exhibit-no" class="modal-exhibit-no">EXHIBIT-000</span>
+        <h2 id="modal-title" class="modal-title">Item Title</h2>
+        <span id="modal-era" class="modal-era-badge">Era Tag</span>
+        
+        <div class="modal-divider"></div>
+        
+        <p id="modal-desc" class="modal-description">Detailed description of the bicycle, historical significance, and design details from the Taurus archive files.</p>
+        
+        <h3 class="specs-title">CURATOR ARCHIVE LOGS</h3>
+        <table class="specs-table">
+          <tr>
+            <td>Frame Tubing</td>
+            <td id="modal-spec-tubing">Premium Alloy Steel</td>
+          </tr>
+          <tr>
+            <td>Lugs / Joints</td>
+            <td id="modal-spec-lugs">Custom Hand-Chiseled</td>
+          </tr>
+          <tr>
+            <td>Restoration Status</td>
+            <td id="modal-spec-status">Fully Restored, Museum Grade</td>
+          </tr>
+        </table>
+        
+        <div class="modal-actions">
+          <button class="btn btn-primary modal-action-btn">Request High-Res Blueprint</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-accent">T</span>AURUS<span class="logo-sub">ATELIER</span>
+        </div>
+        <p class="footer-desc">Crafting history, preserving metallurgy. A digital exhibition of Italian steel cycling heritage.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>EXHIBITION</h4>
+        <a href="#origin">The Origin</a>
+        <a href="#timeline">The Timeline</a>
+        <a href="#atelier">The Atelier</a>
+        <a href="#gallery">The Gallery</a>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>ATELIER DETAILS</h4>
+        <p>Curator: curator@taurusatelier.com</p>
+        <p>Location: Milan / Web Archive</p>
+        <p>Active Workspace: <a href="file:///C:/Users/My%20PC/.gemini/antigravity/scratch/taurus-bike-web/" class="workspace-link">taurus-bike-web</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Taurus Bike Web. Created for archival preservation.</p>
+    </div>
+  </footer>
+  <!-- Script -->
+  <script src="script.js"></script>
 </body>
 </html>
